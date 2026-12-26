@@ -1,9 +1,9 @@
 [package]
 name = "rosie-localsend"
 version = "0.2.3"
-edition.workspace = true
-license.workspace = true
-repository.workspace = true
+edition = "2021"
+license = "AGPL-3.0-or-later"
+repository = "https://github.com/tahuffman1s/rosie-localsend"
 description = "LocalSend protocol v2 core (discovery, HTTPS server, client) for Rosie"
 
 [lib]
@@ -14,7 +14,7 @@ name = "localsend"
 path = "src/main.rs"
 
 [dependencies]
-rosie-app.workspace = true
+rosie-app = { git = "https://github.com/tahuffman1s/rosie", rev = "f7861f5" }
 rustls = { version = "0.23", default-features = false, features = ["ring", "std", "tls12"] }
 rustls-pki-types = "1"
 rcgen = { version = "0.14", default-features = false, features = ["crypto", "pem", "ring"] }
@@ -26,3 +26,10 @@ socket2 = { version = "0.6", features = ["all"] }
 [dev-dependencies]
 png = "0.17"
 tempfile = "3"
+
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true

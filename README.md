@@ -73,3 +73,10 @@ Download API (reverse transfer / web share), text-message offers (preview-only f
 for receiving, multi-interface multicast join.
 
 The icon is `icon.svg`.
+
+## Releases
+
+A push to `main` with a new version in `app.toml` (and the same in `Cargo.toml`) is tested, built and
+released here as `v<version>` by the workflow all of Rosie's apps share
+([rosie-apps](https://github.com/tahuffman1s/rosie-apps), `app.yml`). Rosie's store, whose signed
+index rosie-apps keeps, takes the latest release from here.
