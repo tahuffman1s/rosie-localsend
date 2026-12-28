@@ -1,6 +1,6 @@
 [package]
 name = "rosie-localsend"
-version = "0.2.6"
+version = "0.2.7"
 edition = "2021"
 license = "AGPL-3.0-or-later"
 repository = "https://github.com/tahuffman1s/rosie-localsend"
@@ -14,7 +14,7 @@ name = "localsend"
 path = "src/main.rs"
 
 [dependencies]
-rosie-app = { git = "https://github.com/tahuffman1s/rosie-sdk", rev = "c18d6b656720" }
+rosie-app = { git = "https://github.com/tahuffman1s/rosie-sdk", rev = "ef282de03305" }
 rustls = { version = "0.23", default-features = false, features = ["ring", "std", "tls12"] }
 rustls-pki-types = "1"
 rcgen = { version = "0.14", default-features = false, features = ["crypto", "pem", "ring"] }
